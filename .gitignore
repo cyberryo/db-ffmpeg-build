@@ -1,0 +1,5 @@
+BUILD_OUTPUT/
+*.o
+*.a
+*.dylib
+.DS_Store
